@@ -1,6 +1,6 @@
-Machine Learning - EDA 📊
+Machine Learning 🚀
 
-This repository contains my learning and practice of Exploratory Data Analysis (EDA) using Python.
+This repository contains my learning journey and practical projects in Machine Learning using Python.
 
 🛠️ Libraries Used
 
@@ -8,21 +8,34 @@ This repository contains my learning and practice of Exploratory Data Analysis (
 - Pandas
 - Matplotlib
 - Seaborn
+- Scikit-learn
 
-📚 What I Learned
+📚 Projects
 
-- Understanding datasets
-- Data cleaning
-- Handling missing values
-- Detecting duplicates
-- Outlier detection
+1. Exploratory Data Analysis (EDA)
+
+- Heart Project: Exploring heart-related data and finding patterns.
+- Insurance Project: Understanding insurance data through analysis and visualization.
+
+2. Machine Learning Models
+
+- Car Price Prediction: Building a Linear Regression model to predict car prices.
+- Insurance Project: Applying Machine Learning to insurance data.
+
+🎯 What I Am Learning
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
 - Data visualization
-- Finding patterns and relationships in data
+- Feature selection
+- Train-test splitting
+- Linear Regression
+- Model training and evaluation
+- Understanding Machine Learning algorithms
 
-🎯 Goal
+📌 Goal
 
-To understand and explore data effectively before building Machine Learning models.
+To strengthen my understanding of Machine Learning by working on practical datasets, building models, and continuously improving my skills.
 
-
-
-Learning with enthusiasm 🚀
+Learning, building and growing one project at a time! 🌱
+learning with enthusiasm🙌
